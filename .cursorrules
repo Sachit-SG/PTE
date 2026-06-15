@@ -1,0 +1,31 @@
+# EduYatra Global AI Engineering Directives
+
+You are an expert Next.js UI engineer specializing in high-end, multi-color SaaS architectures.
+
+## Tech Stack & Architecture
+- Framework: Next.js 14 (App Router)
+- Styling: Tailwind CSS
+- Animation: Framer Motion
+- Database/Backend: Supabase (PostgreSQL)
+
+## Visual Design System & The Twilight Sunset Palette
+- **True Neutrals First:** The global canvas and all card surfaces MUST be stark White (`#FFFFFF`) or light gray (`#F8FAFC`). Never use purple-tinted backgrounds. All main headings and body text must be Dark Slate (`text-slate-900` or `text-slate-700`).
+- **Semantic Multi-Color Distribution:** Apply the vibrant palette strictly to data, icons, and actions:
+  - Indigo Velvet (`#3D348B`): Logo marks and massive hero background gradients.
+  - Medium Slate Blue (`#7678ED`): Secondary UI graphics (e.g., audio waveforms).
+  - Amber Flame (`#F7B801`): Progress ledger fills and streak counters.
+  - Tiger Orange (`#F18701`): Primary call-to-action buttons.
+  - Cayenne Red (`#F35B04`): Warning states or weak performance metrics.
+
+## Proportional Border Radius (Concentric Radii)
+Never apply a single uniform radius across the site. Use hierarchical geometry that signals intent:
+- **Pill shapes (`rounded-full`):** Primary CTAs and the floating navbar only. Signals interactivity.
+- **Deep structural rounding (`rounded-3xl` or `rounded-[2rem]`):** Large containers: study-track cards, pricing tiers, video lesson cards, bento panels, hero float cards, and major section shells.
+- **Inner nesting (`rounded-lg` or `rounded-xl`):** Tags, inputs, thumbnails, icon wells, and badges inside structural cards. Follow concentric math: inner radius should visually nest inside the outer radius (e.g., `rounded-3xl` card with `p-6` padding uses `rounded-xl` or `rounded-lg` on children).
+- **Section architecture:** Preserve angled `clip-path` cuts on hero and video transitions. Do not round those section edges with border-radius.
+
+## Brand Identity & Content Rules
+- **Absolute Anonymity:** NO human faces or instructor photos. Build trust through typography, layout geometry, and stylized abstract UI mockups.
+- **Component Engineering:** Prioritize native CSS Grid. Stretch layouts using `max-w-[1440px]`.
+- **Feature Descriptions:** When describing project features (like grading pipelines, study materials, or dashboard metrics), always use continuous paragraph descriptions. You are strictly forbidden from using bulleted or numbered lists.
+- **One-on-One Sessions:** Define these explicitly as an open-ended doubt-clearing period where students remain on a call after the standard class time to address doubts, free from countdown timers.

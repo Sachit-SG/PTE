@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-poppins: "Poppins", var(--font-inter);
+  --font-jetbrains-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Twilight Sunset tokens */
+  --neutral-white: #ffffff;
+  --neutral-slate: #0f172a;
+  --velvet: #3d348b;
+  --slateblue: #7678ed;
+  --flame-amber: #ffc82d;
+  --flame-orange: #ffc82d;
+  --brand-yellow: #ffc82d;
+  --cayenne-red: #f35b04;
+  --cinema-dark: #101423;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--neutral-slate);
+  background-color: var(--neutral-white);
+}
+
+/* Angled bottom cut for the hero purple shell */
+.hero-angled-cut {
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+}
+
+@media (min-width: 640px) {
+  .hero-angled-cut {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+}
+
+/* Angled top cut - upward slope from bottom-left to top-right */
+.video-cinema-cut {
+  clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (min-width: 640px) {
+  .video-cinema-cut {
+    clip-path: polygon(0 5%, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+::selection {
+  background: var(--flame-amber);
+  color: var(--neutral-slate);
+}
+
+/* Soft dotted surface for abstract mockups. */
+.soft-dots {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+@keyframes lesson-marquee-rtl {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.lesson-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1.5rem;
+  animation: lesson-marquee-rtl 22s linear infinite;
+  will-change: transform;
+}
+
+.lesson-marquee-track:hover {
+  animation-play-state: paused;
+}
